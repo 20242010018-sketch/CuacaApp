@@ -4,7 +4,6 @@
   <img width="250" alt="WhatsApp Image 2026-12-23 at 00 23 31" src="https://github.com" />
 </p>
 
-
 # CuacaApp ✦
 
 Aplikasi mobile prakiraan cuaca berbasis **React Native** dan **Expo** dengan tampilan bertema pastel Y2K. Aplikasi ini menggunakan API gratis dari **Open-Meteo** (tanpa perlu API key) untuk mencari kota dan menampilkan informasi cuaca saat ini beserta prakiraan 7 hari ke depan.
