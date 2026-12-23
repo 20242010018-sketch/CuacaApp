@@ -1,5 +1,8 @@
-<img width="720" height="1560" alt="WhatsApp Image 2026-12-23 at 00 23 31 (1)" src="https://github.com/user-attachments/assets/840990ca-8ac0-4077-9814-92ecbf5e2f4c" />
-<img width="720" height="1560" alt="WhatsApp Image 2026-12-23 at 00 23 31" src="https://github.com/user-attachments/assets/013b1f77-0379-4e40-b085-c09fc2d8cf0f" />
+<p align="center">
+  <img width="250" alt="WhatsApp Image 2026-12-23 at 00 23 31 (1)" src="https://github.com" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img width="250" alt="WhatsApp Image 2026-12-23 at 00 23 31" src="https://github.com" />
+</p>
 
 
 # CuacaApp ✦
