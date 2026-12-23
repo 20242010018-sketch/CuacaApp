@@ -1,5 +1,5 @@
-<img width="200" height="1560" alt="WhatsApp Image 2026-12-23 at 00 23 31" src="https://github.com/user-attachments/assets/768e0bac-304d-4587-af9f-01ec23157a3b" />
-<img width="200" height="1560" alt="WhatsApp Image 2026-12-23 at 00 23 31 (1)" src="https://github.com/user-attachments/assets/85a22c3c-bdfd-4c75-ba04-5ad45036e9e2" />
+<img width="200" alt="WhatsApp Image 2026-12-23 at 00 23 31" src="https://github.com/user-attachments/assets/768e0bac-304d-4587-af9f-01ec23157a3b" />
+<img width="200" alt="WhatsApp Image 2026-12-23 at 00 23 31 (1)" src="https://github.com/user-attachments/assets/85a22c3c-bdfd-4c75-ba04-5ad45036e9e2" />
 
 # CuacaApp ✦
 
